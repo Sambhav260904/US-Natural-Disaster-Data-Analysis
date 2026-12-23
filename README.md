@@ -1,4 +1,4 @@
-# 🇺🇸 US Natural Disaster Data Analysis
+# US Natural Disaster Data Analysis
 
 ## 📌 Project Overview
 
